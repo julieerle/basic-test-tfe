@@ -1,3 +1,3 @@
-resource "null_resource" "n" {
-count = 50
+resource "random_pet" "r" {
+  count = 10
 }
